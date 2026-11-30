@@ -29,9 +29,9 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 ## PROGRAM
 
-### Name: Girishva K
+### Name: Aadhithya V
 
-### Register Number: 212225040094
+### Register Number: 212225040002
 
 ```python
 import pandas as pd
